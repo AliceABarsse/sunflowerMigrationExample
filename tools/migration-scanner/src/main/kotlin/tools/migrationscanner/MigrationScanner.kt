@@ -17,7 +17,7 @@ fun main() {
     val outputDir = File(projectRoot, "build/scan-results")
     outputDir.mkdirs()
 
-    val outputFile = File(outputDir, "screens.json")
+    val outputFile = File(outputDir, "screens_${System.currentTimeMillis()}.json")
     outputFile.writeText(Gson().toJson(results))
 
     println("Migration scan complete.\nResults written to ${outputFile.absolutePath}")

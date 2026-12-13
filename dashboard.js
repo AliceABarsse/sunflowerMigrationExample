@@ -10,7 +10,7 @@ function complexityClass(score) {
 }
 loadData().then(data => {
     document.getElementById("generatedAt").innerText =
-        "Generated at: " + data.generated_at;
+        "Generated at: " + data.summary.generated_at;
 
     // Summary
     document.getElementById("totalScreens").innerText = data.summary.total_screens;
